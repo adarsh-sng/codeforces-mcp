@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "codeforces-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./src/index.ts"]
+    }
+  }
+}
